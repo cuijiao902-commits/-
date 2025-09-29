@@ -78,14 +78,16 @@ export default {
   methods: {
     setCSSVariables() {
       const root = document.documentElement
-      root.style.setProperty('--gradient-background-start', 'rgb(108, 0, 162)')
-      root.style.setProperty('--gradient-background-end', 'rgb(0, 17, 82)')
-      root.style.setProperty('--first-color', '18, 113, 255')
-      root.style.setProperty('--second-color', '221, 74, 255')
-      root.style.setProperty('--third-color', '100, 220, 255')
-      root.style.setProperty('--fourth-color', '200, 50, 50')
-      root.style.setProperty('--fifth-color', '180, 180, 50')
-      root.style.setProperty('--pointer-color', '140, 100, 255')
+      // 调整为更暗的背景渐变色
+      root.style.setProperty('--gradient-background-start', 'rgb(30, 0, 60)')
+      root.style.setProperty('--gradient-background-end', 'rgb(0, 10, 40)')
+      // 调整渐变球颜色，使其在暗背景下更协调
+      root.style.setProperty('--first-color', '60, 120, 200')
+      root.style.setProperty('--second-color', '120, 60, 180')
+      root.style.setProperty('--third-color', '80, 160, 200')
+      root.style.setProperty('--fourth-color', '140, 40, 40')
+      root.style.setProperty('--fifth-color', '120, 120, 40')
+      root.style.setProperty('--pointer-color', '100, 80, 180')
       root.style.setProperty('--size', '80%')
       root.style.setProperty('--blending-value', 'hard-light')
     },
